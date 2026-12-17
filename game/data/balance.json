@@ -1,0 +1,166 @@
+{
+  "_aciklama": "Maç motoru denge parametreleri. Kod bu dosyayı okur; değerler burada ayarlanır. Birimler: metre, saniye.",
+  "version": 1,
+
+  "ball": {
+    "gravity": 9.81,
+    "roll_c0": 1.1,
+    "roll_c1": 0.42,
+    "air_drag": 0.28,
+    "bounce": 0.56,
+    "bounce_friction": 0.74,
+    "magnus": 0.036,
+    "spin_decay": 0.55,
+    "radius": 0.11
+  },
+
+  "move": {
+    "speed_base": 5.1,
+    "speed_pace": 3.8,
+    "jog_factor": 0.74,
+    "accel_base": 15.0,
+    "accel_attr": 12.0,
+    "brake_mult": 1.75,
+    "turn_base": 24.0,
+    "turn_agility": 20.0,
+    "reverse_brake": 1.3,
+    "face_turn": 20.0,
+    "ball_speed_base": 0.80,
+    "ball_speed_ctl": 0.15,
+    "tired_speed_loss": 0.16,
+    "player_radius": 0.42
+  },
+
+  "stamina": {
+    "drain_jog": 0.0011,
+    "drain_sprint": 0.0052,
+    "drain_press_bonus": 0.0012,
+    "recover_idle": 0.0018,
+    "attr_scale": 0.55,
+    "halftime_recover": 0.12
+  },
+
+  "control": {
+    "reach": 0.9,
+    "reach_z": 1.1,
+    "first_touch_speed_ok": 9.0,
+    "first_touch_speed_ctl": 16.0,
+    "heavy_touch_keep": 0.32,
+    "lose_radius": 2.7,
+    "touch_radius": 0.85,
+    "touch_cd_jog": 0.2,
+    "touch_cd_sprint": 0.34,
+    "push_jog": 0.6,
+    "push_sprint": 1.4,
+    "push_mult_jog": 1.03,
+    "push_mult_sprint": 1.08,
+    "assist_push_scale": [1.25, 1.0, 0.82, 0.68],
+    "assist_error_scale": [1.5, 1.0, 0.7, 0.45],
+    "touch_error_deg": 14.0,
+    "stop_reach": 1.3,
+    "owner_kick_reach": 1.35,
+    "turn_touch_gap": 0.07,
+    "turn_touch_deg": 50.0,
+    "pass_lock_deg": 20.0,
+    "pass_lock_max": 1.8
+  },
+
+  "pass": {
+    "ground_speed_min": 7.0,
+    "ground_speed_max": 24.0,
+    "arrive_speed": 6.5,
+    "error_deg_base": 1.6,
+    "error_deg_skill": 8.5,
+    "error_speed_skill": 0.12,
+    "pressure_error": 0.7,
+    "first_time_error": 1.45,
+    "body_angle_error": 0.6,
+    "lob_time_base": 0.55,
+    "lob_time_per_m": 0.047,
+    "lob_max_dist": 62.0,
+    "cross_time_per_m": 0.04,
+    "throw_max_speed": 15.0
+  },
+
+  "shot": {
+    "speed_base": 17.0,
+    "speed_power": 15.5,
+    "speed_attr_lo": 0.8,
+    "speed_attr_hi": 1.04,
+    "error_deg_base": 1.5,
+    "error_deg_skill": 6.0,
+    "error_power": 0.75,
+    "error_pressure": 0.8,
+    "error_balance": 0.45,
+    "error_weak_foot": 0.13,
+    "error_first_time": 1.35,
+    "error_volley": 1.55,
+    "error_header": 1.3,
+    "error_vertical_mult": 0.75,
+    "header_speed": 14.5,
+    "max_ai_range": 31.0
+  },
+
+  "tackle": {
+    "stand_reach": 1.35,
+    "stand_lunge": 0.24,
+    "slide_speed": 8.6,
+    "slide_time": 0.62,
+    "slide_reach": 1.15,
+    "down_after_slide": 0.75,
+    "beaten_stun": 0.62,
+    "skill_k": 0.01,
+    "base_p": 0.34,
+    "ball_far_bonus": 0.3,
+    "behind_penalty": 0.34,
+    "foul_base": 0.07,
+    "foul_behind": 0.38,
+    "foul_slide_mult": 1.9,
+    "card_yellow_p": 0.2,
+    "card_red_p": 0.012
+  },
+
+  "keeper": {
+    "react_base": 0.15,
+    "react_skill": 0.2,
+    "react_screen": 0.07,
+    "dive_speed_base": 4.4,
+    "dive_speed_skill": 3.4,
+    "arm_reach": 0.95,
+    "reach_z": 2.65,
+    "save_base": 0.55,
+    "save_skill": 0.42,
+    "save_speed_penalty": 0.013,
+    "save_stretch_penalty": 0.3,
+    "catch_speed": 19.0,
+    "out_factor": 0.13,
+    "out_min": 0.8,
+    "out_max": 5.5,
+    "claim_radius": 6.5,
+    "hold_time": 2.2
+  },
+
+  "ai": {
+    "team_tick": 0.15,
+    "decide_tick": [0.34, 0.28, 0.22, 0.17, 0.13],
+    "decide_noise": [0.1, 0.065, 0.04, 0.025, 0.012],
+    "react_delay": [0.42, 0.33, 0.25, 0.19, 0.14],
+    "mark_tightness": [0.45, 0.6, 0.75, 0.88, 1.0],
+    "shot_k": 4.4,
+    "keep_bonus": 0.04,
+    "loss_cost_own": 0.5,
+    "loss_cost_opp": 0.05,
+    "dribble_bonus": 0.02,
+    "hold_value": 0.02,
+    "idle_press_t": 3.0,
+    "idle_press_speed": 1.0
+  },
+
+  "rules": {
+    "offside": true,
+    "fouls": true,
+    "advantage_time": 1.6,
+    "half_minutes": 45,
+    "wall_distance": 9.15
+  }
+}

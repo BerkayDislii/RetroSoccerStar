@@ -1,0 +1,22 @@
+# Araç zinciri (tools/setup_toolchain.sh ile yeniden indirilir)
+.toolchain/
+# İmza materyali: ASLA depoya girmez
+.signing/
+# Godot içe aktarma önbelleği
+game/.godot/
+# Derleme çıktıları
+build/*.apk
+build/*.idsig
+*.tmp
+
+# Test çıktıları
+/docs/test_out/
+
+# Derleme çıktıları
+/build/
+
+# Güvenlik
+*.keystore
+*.jks
+.env
+.env.*
